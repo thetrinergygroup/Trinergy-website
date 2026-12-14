@@ -46,3 +46,4 @@ Do this only after the Netlify site looks right:
 ## Editing later
 
 Each page is a folder with an `index.html` inside. Open it in any text editor, change the words and save. Commit to GitHub, and Netlify republishes automatically. The colors are at the top of `assets/css/style.css`: rose `#d4a7a2` and gray `#767676`, the same as the old site.
+
