@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Appointment | The Trinergy Group</title>
+  <meta name="description" content="Request an appointment with The Trinergy Group.">
+  <link rel="canonical" href="https://thetrinergygroup.com/contact/request-appointment/">
+  <meta property="og:title" content="Request Appointment | The Trinergy Group">
+  <meta property="og:description" content="Request an appointment with The Trinergy Group.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thetrinergygroup.com/contact/request-appointment/">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Consulting ~ Tax ~ Accounting Services</span>
+      <span class="topbar-contact"><a href="tel:+17704303003"><i class="fa-solid fa-phone"></i> 770-430-3003</a>
+      <a href="mailto:info@thetrinergygroup.com"><i class="fa-solid fa-envelope"></i> info@thetrinergygroup.com</a></span>
+    </div>
+  </div>
+  <div class="container brand-row">
+    <a class="logo" href="/">The Trinergy Group</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><i class="fa-solid fa-bars"></i><span>Menu</span></button>
+  </div>
+  <nav id="site-nav" class="site-nav" aria-label="Main">
+    <ul class="container">
+        <li><a href="/">Home</a></li>
+        <li class="has-sub">
+          <button class="sub-toggle" aria-expanded="false">About Us <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <ul class="sub"><li><a href="/profile/">Who We Are</a></li><li><a href="/our-team/">Our Team</a></li><li><a href="/cancellation-and-refund-policy/">Cancellation and Refund Policy</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li></ul>
+        </li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/resources/">Resources</a></li>
+        <li><a href="/resources/#forms">Forms</a></li>
+        <li><a href="/make-a-payment/">Make a Payment</a></li>
+        <li><a href="/portal/">Client Portal</a></li>
+        <li class="has-sub active">
+          <button class="sub-toggle" aria-expanded="false">Contact <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <ul class="sub"><li><a href="/contact/">Contact</a></li><li><a href="/contact/request-appointment/" aria-current="page">Request Appointment</a></li><li><a href="/contact/share-testimonial/">Share Testimonial</a></li><li><a href="/our-affiliates/">Our Affiliates</a></li></ul>
+        </li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container"><h1>Request Appointment</h1></div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      <p class="lead center">Schedule your consultation, ask about our services, or just let us know how we can help you. We’ll contact you to confirm a time.</p>
+      <form class="form" name="appointment" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="appointment">
+      <p class="hidden"><label>Don’t fill this out: <input name="bot-field"></label></p>
+      <div class="grid-2 tight"><div class="field"><label for="first_name">First Name <span class="req">*</span></label><input id="first_name" type="text" name="first_name" required></div><div class="field"><label for="last_name">Last Name <span class="req">*</span></label><input id="last_name" type="text" name="last_name" required></div></div><div class="grid-2 tight"><div class="field"><label for="email">Email <span class="req">*</span></label><input id="email" type="email" name="email" required></div><div class="field"><label for="phone">Phone <span class="req">*</span></label><input id="phone" type="tel" name="phone" required></div></div><div class="grid-2 tight">
+      <div class="field"><label for="contact_method">Preferred Contact Method</label>
+        <select id="contact_method" name="contact_method"><option>Phone</option><option>Email</option><option>Text</option></select></div>
+      <div class="field"><label for="meeting_type">Meeting Type</label>
+        <select id="meeting_type" name="meeting_type"><option>Phone call</option><option>Video meeting</option><option>In person</option></select></div>
+    </div>
+    <div class="grid-2 tight"><div class="field"><label for="preferred_date">Preferred Date</label><input id="preferred_date" type="date" name="preferred_date"></div><div class="field"><label for="preferred_time">Preferred Time</label><input id="preferred_time" type="time" name="preferred_time"></div></div>
+    <div class="field"><label for="service">Service Needed</label>
+      <select id="service" name="service"><option value="">Select a service</option><option>Accounting Software Selection &amp; Implementation</option><option>Audits, Reviews, and Compilations</option><option>Bookkeeping/Write-Up</option><option>Business Consulting</option><option>Business Entity Selection</option><option>Financial Statements</option><option>Management Advisory Services</option><option>Notary Public</option><option>Payroll Services</option><option>Retirement Planning</option><option>Sales Tax Services</option><option>Tax Preparation &amp; Planning</option><option>Other</option></select></div><div class="field"><label for="message">How can we help?</label><textarea id="message" name="message" rows="6"></textarea></div>
+      
+      <button class="btn btn-rose" type="submit">Request Appointment</button>
+    </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo logo-footer">The Trinergy Group</p>
+      <p>Consulting ~ Tax ~ Accounting Services</p>
+      <div class="social">
+        <a href="https://www.facebook.com/trinergygroup/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/thetrinergygroup/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://x.com/trinergygroup" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.threads.net/@thetrinergygroup" target="_blank" rel="noopener" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+      </div>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <p><i class="fa-solid fa-phone"></i> <a href="tel:+17704303003">770-430-3003</a><br>
+      <i class="fa-solid fa-fax"></i> Fax: 404-874-0601<br>
+      <i class="fa-solid fa-envelope"></i> <a href="mailto:info@thetrinergygroup.com">info@thetrinergygroup.com</a></p>
+      <p><a class="btn btn-rose btn-sm" href="/contact/request-appointment/">Request Appointment</a></p>
+    </div>
+    <div>
+      <h2>Quick Links</h2>
+      <ul class="plain">
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/portal/">Client Portal</a></li>
+        <li><a href="/make-a-payment/">Make a Payment</a></li>
+        <li><a href="/resources/">Resources &amp; Forms</a></li>
+      </ul>
+    </div>
+    <div class="members">
+      <h2>Member Of</h2>
+      <a href="https://www.aicpa-cima.com/" target="_blank" rel="noopener"><img src="/assets/images/aicpa-member.gif" alt="AICPA Member Logo" width="90" height="90" loading="lazy" onerror="this.remove()"></a>
+      <a href="https://www.natptax.com/" target="_blank" rel="noopener"><img src="/assets/images/natp-member.gif" alt="National Association of Tax Professionals Member Logo" width="90" height="90" loading="lazy" onerror="this.remove()"></a>
+    </div>
+  </div>
+  <div class="copyright">
+    <div class="container">
+      &copy; <span data-year>2026</span> The Trinergy Group. All rights reserved. &middot;
+      <a href="/privacy-policy/">Privacy Policy</a> &middot;
+      <a href="/cancellation-and-refund-policy/">Cancellation &amp; Refund Policy</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

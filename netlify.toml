@@ -1,0 +1,48 @@
+[build]
+  publish = "."
+
+# Old WordPress URLs that no longer exist -> closest new page
+[[redirects]]
+  from = "/privacy/"
+  to = "/privacy-policy/"
+  status = 301
+[[redirects]]
+  from = "/terms/"
+  to = "/privacy-policy/"
+  status = 301
+[[redirects]]
+  from = "/newsletter/*"
+  to = "/#newsletter"
+  status = 301
+[[redirects]]
+  from = "/newsletter-archives/*"
+  to = "/#newsletter"
+  status = 301
+[[redirects]]
+  from = "/subscribe/*"
+  to = "/#newsletter"
+  status = 301
+[[redirects]]
+  from = "/client-library/*"
+  to = "/resources/"
+  status = 301
+[[redirects]]
+  from = "/resources/*"
+  to = "/resources/"
+  status = 301
+[[redirects]]
+  from = "/link.php"
+  to = "/#refund"
+  status = 301
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
