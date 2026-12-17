@@ -170,7 +170,6 @@ aside .social a { background: var(--rose); }
   .has-sub:hover .sub { display: none; }
   .has-sub.open .sub { display: block; }
   .sub-toggle { width: 100%; text-align: left; }
-  .topbar-inner > span:first-child { display: none; }
   .topbar a { margin: 0 1rem 0 0; }
   .service-toc { grid-template-columns: 1fr; }
   .hero-box { padding: 2rem 1.5rem; }
@@ -183,3 +182,10 @@ aside .social a { background: var(--rose); }
   .logo { font-size: 1.65rem; }
   .logo-footer { font-size: 1.6rem; }
 }
+
+/* New logo image in the header */
+.logo-img { display: block; line-height: 0; }
+.logo-img img { display: block; width: 340px; max-width: 70vw; height: auto; }
+@media (max-width: 900px) { .logo-img img { width: 220px; } }
+.topbar-inner { justify-content: flex-end; }
+@media (max-width: 900px) { .topbar-inner { justify-content: flex-start; } }
